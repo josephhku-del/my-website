@@ -179,8 +179,8 @@
             <div class="brand">ICEC-PAQS <span>2028</span></div>
             <div class="nav-right">
                 <div class="nav-links">
-                    <a href="#about"><span class="lang-en">About</span><span class="lang-zh">關於大會</span></a>
                     <a href="#video"><span class="lang-en">Video</span><span class="lang-zh">宣傳影片</span></a>
+                    <a href="#about"><span class="lang-en">About</span><span class="lang-zh">關於大會</span></a>
                     <a href="#programme"><span class="lang-en">Programme</span><span class="lang-zh">大會議程</span></a>
                     <a href="#sponsorship"><span class="lang-en">Sponsorship</span><span class="lang-zh">贊助方案</span></a>
                     <a href="#committee"><span class="lang-en">Committee</span><span class="lang-zh">籌備委員會</span></a>
@@ -240,16 +240,20 @@
             </p>
             
             <div class="video-embed-container">
-                <!-- Most basic embedded format to avoid Error 153 -->
+                <!-- Most compatible standard YouTube embed format to ensure video displays properly -->
                 <iframe 
+                    width="100%" 
+                    height="100%" 
                     src="https://www.youtube.com/embed/D0O5t2peUuI" 
                     title="ICEC-PAQS 2028 Promotional Video" 
                     frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
                     allowfullscreen>
                 </iframe>
             </div>
             
-            <!-- Direct YouTube link just in case the iframe gets blocked -->
+            <!-- Direct YouTube link fallback -->
             <a href="https://www.youtube.com/watch?v=D0O5t2peUuI" target="_blank" class="fallback-video-btn">
                 <span class="lang-en">▶ Watch directly on YouTube</span>
                 <span class="lang-zh">▶ 直接在 YouTube 上觀看</span>
@@ -329,6 +333,11 @@
                 </div>
                 <div class="committee-grid">
                     <div class="committee-card">
+                        <div class="member-photo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeoDlGGm-56X-JMxehtLlS-dB4jH2kB9GrfnLVmD3bPg&s=10" alt="Sr T.T. Cheung"></div>
+                        <div class="member-role"><span class="lang-en">Advisor</span><span class="lang-zh">顧問</span></div>
+                        <div class="member-name">Sr T.T. Cheung</div>
+                    </div>
+                    <div class="committee-card">
                         <div class="member-photo"><img src="https://www.paqs.net/sites/default/files/content_media/FrancisLeung-002.jpg?s3093484d1541777612" alt="Sr Francis Leung"></div>
                         <div class="member-role"><span class="lang-en">Advisor</span><span class="lang-zh">顧問</span></div>
                         <div class="member-name">Sr Francis Leung</div>
@@ -338,15 +347,10 @@
                         <div class="member-role"><span class="lang-en">Advisor</span><span class="lang-zh">顧問</span></div>
                         <div class="member-name">Sr Keith Yim</div>
                     </div>
-                    <div class="committee-card">
-                        <div class="member-photo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeoDlGGm-56X-JMxehtLlS-dB4jH2kB9GrfnLVmD3bPg&s=10" alt="Sr T.T. Cheung"></div>
-                        <div class="member-role"><span class="lang-en">Advisor</span><span class="lang-zh">顧問</span></div>
-                        <div class="member-name">Sr T.T. Cheung</div>
-                    </div>
                 </div>
             </div>
 
-            <!-- Committee Members & Core Roles Group -->
+            <!-- Committee Members & Core Roles Group (Alphabetized after Chair) -->
             <div class="committee-group">
                 <div class="committee-group-title">
                     <span class="lang-en">Committee Members & Core Roles</span>
@@ -354,14 +358,14 @@
                 </div>
                 <div class="committee-grid">
                     
-                    <!-- OC Chair always first -->
+                    <!-- Chair always goes first -->
                     <div class="committee-card">
                         <div class="member-photo"><img src="https://www.hkis.org.hk/ufiles/08JosephChong_Cropped.JPG" alt="Sr Joseph Chong"></div>
                         <div class="member-role"><span class="lang-en">OC Chair</span><span class="lang-zh">籌備委員會主席</span></div>
                         <div class="member-name">Sr Joseph Chong</div>
                     </div>
 
-                    <!-- Rest in Alphabetical Order by First Name -->
+                    <!-- Alphabetical order by first name starts here -->
                     <div class="committee-card">
                         <div class="member-photo"><img src="https://www.hkis.org.hk/ufiles/2021_qsd_pre.jpg" alt="Sr Amelia Fok"></div>
                         <div class="member-role"><span class="lang-en">Committee Member</span><span class="lang-zh">委員</span></div>
@@ -403,7 +407,7 @@
                         <div class="member-role"><span class="lang-en">Committee Member</span><span class="lang-zh">委員</span></div>
                         <div class="member-name">Sr Daniel Ho</div>
                     </div>
-                    
+
                     <div class="committee-card">
                         <div class="member-photo"><img src="https://www.hkis.org.hk/ufiles/tanglaiyee.jpg" alt="Sr Dr. Sandy Tang"></div>
                         <div class="member-role"><span class="lang-en">Committee Member</span><span class="lang-zh">委員</span></div>
@@ -475,7 +479,7 @@
                             <span class="lang-zh">宣傳影片</span>
                         </div>
                     </div>
-                    
+
                     <div class="committee-card">
                         <div class="member-photo"><img src="https://www.hkis.org.hk/ufiles/choishinglam.jpg" alt="Sr Sunny Choi"></div>
                         <div class="member-role"><span class="lang-en">Committee Member</span><span class="lang-zh">委員</span></div>
@@ -485,7 +489,7 @@
                             <span class="lang-zh">中國內地事務 (CCEA及內地機構)</span>
                         </div>
                     </div>
-                    
+
                     <div class="committee-card">
                         <div class="member-photo"><img src="https://www.hkis.org.hk/ufiles/01TimNgai.jpg" alt="Sr Tim Ngai"></div>
                         <div class="member-role"><span class="lang-en">Committee Member</span><span class="lang-zh">委員</span></div>
@@ -497,6 +501,7 @@
                         <div class="member-role"><span class="lang-en">Committee Member</span><span class="lang-zh">委員</span></div>
                         <div class="member-name">Sr Winnie Wong</div>
                     </div>
+
                 </div>
             </div>
         </div>

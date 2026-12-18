@@ -15,7 +15,7 @@
 
         /* Top Backdrop Banner */
         .top-backdrop-container { width: 100%; background-color: #0b1e33; display: flex; justify-content: center; align-items: center; border-bottom: 3px solid #c92a2a; padding: 12px 0; }
-        .top-backdrop-img { width: 100%; max-height: 320px; height: auto; object-fit: cover; display: block; }
+        .top-backdrop-img { width: 100%; max-height: 320px; height: auto; object-fit: contain; display: block; }
 
         /* Navbar */
         .navbar { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 2px 20px rgba(0,0,0,0.06); padding: 14px 0; position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(0,0,0,0.05); }
@@ -39,7 +39,7 @@
         .hero-logos-container { display: flex; justify-content: center; align-items: center; gap: 40px; margin-bottom: 36px; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 24px 48px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.2); max-width: 95%; flex-wrap: wrap; box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
         .hero-logo-item { display: flex; align-items: center; text-decoration: none; transition: transform 0.2s ease; }
         .hero-logo-item:hover { transform: translateY(-2px); }
-        .logo-img-full { max-width: 140px; height: 64px; background: transparent; object-fit: cover; }
+        .logo-img-full { max-width: 140px; height: 64px; background: transparent; object-fit: contain; }
         .hero-badge { display: inline-block; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(8px); color: #fff; font-weight: 700; font-size: 0.85rem; letter-spacing: 1.5px; padding: 8px 24px; border-radius: 30px; margin-bottom: 24px; border: 1px solid rgba(255,255,255,0.2); text-transform: uppercase; }
         .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: #ffffff; max-width: 1000px; }
         .hero h1 .highlight { color: #f4c542; text-shadow: 0 0 20px rgba(244, 197, 66, 0.2); }
@@ -84,14 +84,14 @@
         .section-organiser { padding: 70px 0; background: #ffffff; }
         .section-organiser .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px 60px; text-align: center; }
         .organiser-card { background: #f8fafc; padding: 48px 48px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.04); max-width: 600px; flex: 1; display: flex; flex-direction: column; align-items: center; border: 1px solid #e2e8f0; }
-        .card-logo-img-full { max-width: 240px; height: 90px; background: transparent; object-fit: cover; margin-bottom: 24px; }
+        .card-logo-img-full { max-width: 240px; height: 90px; background: transparent; object-fit: contain; margin-bottom: 24px; }
         .organiser-card h3 { font-size: 1.05rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #6b7f94; margin-bottom: 12px; }
         .organiser-card .org-name { font-size: 1.9rem; font-weight: 800; color: #0b1e33; line-height: 1.3; }
         .organiser-card .org-desc { margin-top: 16px; color: #2c4c6e; font-size: 1rem; line-height: 1.6; }
         .partner-block { font-size: 1rem; color: #2c4c6e; max-width: 400px; background: #f8fafc; padding: 32px; border-radius: 20px; border: 1px solid #e2e8f0; box-shadow: 0 8px 24px rgba(0,0,0,0.03); }
         .partner-block strong { display: block; margin-bottom: 20px; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; color: #6b7f94; }
         .partner-logos { display: flex; flex-direction: column; align-items: center; gap: 24px; margin-top: 18px; }
-        .partner-logo-img-full { max-width: 180px; height: 60px; background: transparent; object-fit: cover; }
+        .partner-logo-img-full { max-width: 180px; height: 60px; background: transparent; object-fit: contain; }
 
         /* Contact Section */
         .section-contact { padding: 70px 0; background: #0b1e33; color: #ffffff; }
@@ -388,7 +388,7 @@ html,body{overflow-x:clip}
                     </div>
 
                     <div class="committee-card">
-                        <div class="member-photo"><img src="sasa-zhang.jpg" alt="Sr Sasa Zhang" style="object-fit: cover; object-position: center;"></div>
+                        <div class="member-photo"><img src="sasa-zhang.jpg" alt="Sr Sasa Zhang" style="object-fit: contain; object-position: center;"></div>
                         <div class="member-role"><span class="lang-en">Committee Member</span><span class="lang-zh">委员</span></div>
                         <div class="member-name"><span class="lang-en">Sr Sasa Zhang</span><span class="lang-zh">张莎莎测量师</span></div>
                         <div class="member-title">
@@ -431,10 +431,6 @@ html,body{overflow-x:clip}
             <div style="font-size:0.85rem;">
                 <span class="lang-en">Organised by The Hong Kong Institute of Surveyors</span>
                 <span class="lang-zh">主办：香港测量师学会</span>
-                &nbsp;|&nbsp;
-                <a href="#"><span class="lang-en">Privacy</span><span class="lang-zh">私隐政策</span></a>
-                ·
-                <a href="#contact"><span class="lang-en">Contact</span><span class="lang-zh">联络我们</span></a>
             </div>
             <div class="social-links"><span class="social-label"><span class="lang-en">Follow us</span><span class="lang-zh">关注我们</span></span><a class="social-btn social-fb" href="https://www.facebook.com/profile.php?id=1571518762703575" target="_blank" rel="noopener" aria-label="Facebook — ICEC PAQS 2028 Hong Kong"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a class="social-btn social-li" href="https://www.linkedin.com/company/icec-paqs-2028-hong-kong/" target="_blank" rel="noopener" aria-label="LinkedIn — ICEC PAQS 2028 Hong Kong"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M6.9 8.6H4V20h2.9V8.6zM5.4 7.3a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4zM20 13.4c0-3-1.6-4.9-4.2-4.9-1.5 0-2.4.8-2.9 1.5V8.6H10V20h2.9v-5.7c0-1.2.5-2 1.7-2 1.1 0 1.6.7 1.6 2V20H20v-6.6z"/></svg></a></div>
         </div>

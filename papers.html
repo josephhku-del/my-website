@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Call for Papers · ICEC-PAQS 2028</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&family=Noto+Sans+TC:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', 'Noto Sans TC', sans-serif; background-color: #f8fafc; color: #0b1e33; line-height: 1.6; scroll-behavior: smooth; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+        /* Top Backdrop Banner */
+        .top-backdrop-container { width: 100%; background-color: #0b1e33; display: flex; justify-content: center; align-items: center; border-bottom: 3px solid #c92a2a; padding: 12px 0; }
+        .top-backdrop-img { width: 100%; max-height: 320px; height: auto; object-fit: contain; display: block; }
+
+        /* Navbar */
+        .navbar { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 2px 20px rgba(0,0,0,0.06); padding: 14px 0; position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+        .brand { font-weight: 900; font-size: 1.2rem; letter-spacing: -0.02em; color: #0b1e33; }
+        .brand span { color: #c92a2a; }
+        .nav-right { display: flex; align-items: center; gap: 20px; }
+        .nav-links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+        .nav-links a { text-decoration: none; color: #1e3a5f; font-weight: 600; font-size: 0.92rem; transition: color 0.2s; }
+        .nav-links a:hover { color: #c92a2a; }
+
+        /* Language Toggle Button */
+        .lang-switch { display: flex; gap: 4px; background: #f1f5f9; padding: 4px; border-radius: 30px; border: 1px solid #e2e8f0; }
+        .lang-btn { background: transparent; border: none; padding: 6px 14px; border-radius: 30px; font-weight: 700; font-size: 0.8rem; cursor: pointer; transition: all 0.2s; color: #6b7f94; font-family: inherit; }
+        .lang-btn.active { background: #0b1e33; color: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+        .lang-btn:hover:not(.active) { color: #0b1e33; }
+
+        /* Hero Header */
+        .hero { position: relative; padding: 90px 0 80px; background-color: #0b1e33; background-image: linear-gradient(135deg, rgba(11, 30, 51, 0.88) 0%, rgba(11, 30, 51, 0.95) 100%), url('https://images.unsplash.com/photo-1506158669146-619067262a36?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; border-bottom: 4px solid #c92a2a; text-align: center; }
+        .hero .container { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; }
+        .hero-logos-container { display: flex; justify-content: center; align-items: center; gap: 40px; margin-bottom: 36px; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 24px 48px; border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.2); max-width: 95%; flex-wrap: wrap; box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
+        .hero-logo-item { display: flex; align-items: center; text-decoration: none; transition: transform 0.2s ease; }
+        .hero-logo-item:hover { transform: translateY(-2px); }
+        .logo-img-full { max-width: 140px; height: 64px; background: transparent; object-fit: contain; }
+        .hero-badge { display: inline-block; background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(8px); color: #fff; font-weight: 700; font-size: 0.85rem; letter-spacing: 1.5px; padding: 8px 24px; border-radius: 30px; margin-bottom: 24px; border: 1px solid rgba(255,255,255,0.2); text-transform: uppercase; }
+        .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: #ffffff; max-width: 1000px; }
+        .hero h1 .highlight { color: #f4c542; text-shadow: 0 0 20px rgba(244, 197, 66, 0.2); }
+        .hero .subhead { font-size: clamp(1.4rem, 2.5vw, 2.2rem); color: rgba(255, 255, 255, 0.95); margin-top: 24px; max-width: 1100px; font-weight: 600; line-height: 1.5; text-shadow: 0 4px 12px rgba(0,0,0,0.4); }
+        .hero .date-location { margin-top: 40px; font-weight: 600; font-size: 1.1rem; color: #ffffff; background: rgba(0, 0, 0, 0.45); backdrop-filter: blur(8px); padding: 12px 32px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.15); display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+
+        /* Promotional Video Section */
+        .section-video { padding: 70px 0; background: #0b1e33; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .section-video .container { max-width: 900px; text-align: center; }
+        .section-video h2 { font-size: 2.2rem; font-weight: 700; margin-bottom: 12px; color: #ffffff; }
+        .section-video p { color: #94a3b8; font-size: 1.05rem; margin-bottom: 32px; }
+        .video-embed-container { position: relative; padding-bottom: 56.25%; /* 16:9 */ height: 0; overflow: hidden; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.15); background: #000; margin-bottom: 24px; }
+        .video-embed-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .fallback-video-btn { display: inline-flex; align-items: center; gap: 8px; background: rgba(255, 255, 255, 0.1); color: #fff; padding: 12px 24px; border-radius: 30px; font-weight: 600; text-decoration: none; border: 1px solid rgba(255, 255, 255, 0.2); transition: background 0.2s; }
+        .fallback-video-btn:hover { background: rgba(255, 255, 255, 0.2); }
+
+        /* About Section */
+        .section-about { padding: 70px 0; background: #ffffff; }
+        .section-about .container { max-width: 1000px; text-align: center; }
+        .section-about h2 { font-size: 2.2rem; font-weight: 700; margin-bottom: 12px; color: #0b1e33; }
+        .theme-block { background: #f0f5fc; padding: 40px 48px; border-radius: 24px; margin: 32px 0 24px; border-left: 8px solid #c92a2a; }
+        .theme-block p { font-size: clamp(1.6rem, 3.5vw, 2.6rem); line-height: 1.4; font-weight: 800; color: #0b1e33; letter-spacing: -0.01em; }
+        .about-description { font-size: 1.1rem; color: #2c4c6e; max-width: 800px; margin: 20px auto 0; line-height: 1.7; }
+
+        /* Committee Section */
+        .section-committee { padding: 70px 0; background: #f1f5f9; border-top: 1px solid #e2e8f0; }
+        .section-committee h2 { font-size: 2.2rem; font-weight: 700; text-align: center; color: #0b1e33; margin-bottom: 12px; }
+        .section-subtitle { text-align: center; color: #6b7f94; font-size: 1.05rem; margin-bottom: 48px; }
+        .committee-group { margin-bottom: 40px; }
+        .committee-group-title { font-size: 1.25rem; font-weight: 800; color: #c92a2a; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 12px; }
+        .committee-group-title::after { content: ''; flex: 1; height: 2px; background: #e2e8f0; }
+        .committee-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        .committee-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 32px 24px 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.02); transition: transform 0.2s, box-shadow 0.2s; text-align: center; }
+        .committee-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(11,30,51,0.08); border-color: #cbd5e1; }
+        .member-photo { width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px; background-color: #f8fafc; border: 4px solid #ffffff; box-shadow: 0 4px 12px rgba(11,30,51,0.08); overflow: hidden; }
+        .member-photo img { width: 100%; height: 100%; object-fit: cover; }
+        .member-role { font-size: 0.82rem; font-weight: 700; color: #6b7f94; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+        .member-name { font-size: 1.2rem; font-weight: 800; color: #0b1e33; margin-bottom: 4px; }
+        .member-title { font-size: 0.9rem; color: #475569; line-height: 1.4; }
+
+        /* Organiser Section */
+        .section-organiser { padding: 70px 0; background: #ffffff; }
+        .section-organiser .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px 60px; text-align: center; }
+        .organiser-card { background: #f8fafc; padding: 48px 48px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.04); max-width: 600px; flex: 1; display: flex; flex-direction: column; align-items: center; border: 1px solid #e2e8f0; }
+        .card-logo-img-full { max-width: 240px; height: 90px; background: transparent; object-fit: contain; margin-bottom: 24px; }
+        .organiser-card h3 { font-size: 1.05rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #6b7f94; margin-bottom: 12px; }
+        .organiser-card .org-name { font-size: 1.9rem; font-weight: 800; color: #0b1e33; line-height: 1.3; }
+        .organiser-card .org-desc { margin-top: 16px; color: #2c4c6e; font-size: 1rem; line-height: 1.6; }
+        .partner-block { font-size: 1rem; color: #2c4c6e; max-width: 400px; background: #f8fafc; padding: 32px; border-radius: 20px; border: 1px solid #e2e8f0; box-shadow: 0 8px 24px rgba(0,0,0,0.03); }
+        .partner-block strong { display: block; margin-bottom: 20px; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; color: #6b7f94; }
+        .partner-logos { display: flex; flex-direction: column; align-items: center; gap: 24px; margin-top: 18px; }
+        .partner-logo-img-full { max-width: 180px; height: 60px; background: transparent; object-fit: contain; }
+
+        /* Contact Section */
+        .section-contact { padding: 70px 0; background: #0b1e33; color: #ffffff; }
+        .section-contact h2 { font-size: 2.2rem; font-weight: 700; text-align: center; color: #ffffff; margin-bottom: 12px; }
+        .section-contact .contact-subtitle { text-align: center; color: #94a3b8; font-size: 1.05rem; margin-bottom: 48px; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: start; }
+        .contact-info-card { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 36px; backdrop-filter: blur(10px); }
+        .contact-info-card h3 { font-size: 1.4rem; font-weight: 800; margin-bottom: 24px; color: #f4c542; }
+        .info-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+        .info-item .icon { font-size: 1.3rem; line-height: 1; margin-top: 3px; }
+        .info-item .details label { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: #94a3b8; font-weight: 700; }
+        .info-item .details p, .info-item .details a { font-size: 1.02rem; color: #f1f5f9; text-decoration: none; font-weight: 600; }
+        .info-item .details a:hover { color: #f4c542; text-decoration: underline; }
+
+        .contact-form-card { background: #ffffff; border-radius: 20px; padding: 36px; color: #0b1e33; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; color: #1e293b; }
+        .form-control { width: 100%; padding: 12px 16px; border-radius: 10px; border: 1px solid #cbd5e1; font-family: inherit; font-size: 0.98rem; color: #0f172a; transition: border-color 0.2s, box-shadow 0.2s; }
+        .form-control:focus { outline: none; border-color: #0b1e33; box-shadow: 0 0 0 3px rgba(11, 30, 51, 0.1); }
+        textarea.form-control { resize: vertical; min-height: 120px; }
+        .submit-btn { width: 100%; background: #c92a2a; color: #ffffff; font-family: inherit; font-weight: 800; font-size: 1.05rem; padding: 14px 28px; border: none; border-radius: 10px; cursor: pointer; transition: background 0.2s, transform 0.1s; }
+        .submit-btn:hover { background: #a61e1e; transform: translateY(-1px); }
+
+        /* Links Section */
+        .section-links { padding: 56px 0 64px; background: #f8fafc; border-top: 1px solid #e2e8f0; }
+        .section-links .container { text-align: center; }
+        .section-links h2 { font-size: 1.8rem; font-weight: 700; margin-bottom: 32px; color: #0b1e33; }
+        .links-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px 32px; max-width: 900px; margin: 0 auto; }
+        .link-card { background: #ffffff; padding: 18px 32px; border-radius: 60px; transition: all 0.2s; font-weight: 600; font-size: 1.05rem; text-decoration: none; color: #0b1e33; border: 1px solid #e2e8f0; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.02); text-align: center; }
+        .link-card:hover { background: #0b1e33; color: #fff; border-color: #0b1e33; transform: translateY(-3px); box-shadow: 0 12px 24px rgba(11,30,51,0.12); }
+
+        /* Footer */
+        .footer { background: #06111e; color: #b0c7dd; padding: 32px 0; text-align: center; font-size: 0.95rem; }
+        .footer a { color: #b0c7dd; text-decoration: underline; text-underline-offset: 3px; }
+        .footer a:hover { color: #ffffff; }
+        .footer .container { display: flex; flex-direction: column; gap: 8px; }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 768px) {
+            .hero-logos-container { gap: 24px; padding: 20px; border-radius: 16px; }
+            .logo-img-full { max-width: 110px; height: 50px; } 
+            .nav-links { gap: 12px; }
+            .nav-links a { font-size: 0.85rem; }
+        }
+        @media (max-width: 600px) {
+            .navbar .container { flex-direction: column; gap: 12px; }
+            .nav-right { width: 100%; justify-content: space-between; }
+            .hero { padding: 60px 0 48px; }
+            .hero h1 { font-size: 2rem; }
+            .hero .subhead { font-size: 1.3rem; } 
+            .hero .date-location { flex-direction: column; gap: 4px; }
+            .theme-block { padding: 24px 20px; }
+            .theme-block p { font-size: 1.4rem; } 
+            .organiser-card { padding: 32px 20px; }
+            .links-grid { flex-direction: column; align-items: center; }
+            .link-card { width: 100%; max-width: 350px; justify-content: center; font-size: 0.95rem; }
+            .top-backdrop-img { max-height: 180px; }
+        }
+
+        /* Language Toggle Visibility Rules */
+        .lang-en, .lang-zh { transition: opacity 0.15s ease; }
+        body:not(.lang-zh) .lang-zh { display: none; }
+        body:not(.lang-en) .lang-en { display: none; }
+        body.lang-en .lang-en { display: inline; }
+        body.lang-en .lang-zh { display: none; }
+        body.lang-zh .lang-zh { display: inline; }
+        body.lang-zh .lang-en { display: none; }
+        body.lang-en .block-en { display: block; }
+        body.lang-en .block-zh { display: none; }
+        body.lang-zh .block-zh { display: block; }
+        body.lang-zh .block-en { display: none; }
+    .future-buttons{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px 20px;background:#fff;border-bottom:1px solid #e2e8f0}.future-buttons button,.future-buttons a{font:inherit;font-size:.88rem;font-weight:700;color:#9aa3ad;background:#f1f3f5;border:1px solid #d9dee3;border-radius:999px;padding:7px 14px;text-decoration:none}.future-buttons button{cursor:not-allowed}.future-buttons a:hover{color:#6b7280;background:#e9edf1}.key-dates{max-width:680px;margin:24px auto 0;border-collapse:collapse;width:100%}.key-dates td{padding:8px 10px;border-bottom:1px solid #e5e7eb}.key-dates td:last-child{text-align:right;white-space:nowrap;color:#dc2626;font-weight:800}</style>
+<style>.future-buttons{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px 16px;background:#fff;border-bottom:1px solid #e2e8f0}.future-buttons a,.future-buttons span{padding:8px 14px;border-radius:999px;font-weight:700;font-size:.88rem;text-decoration:none}.future-buttons a{background:#0b1e33;color:#fff}.future-buttons a:hover{background:#c92a2a}.future-buttons span{background:#e2e8f0;color:#64748b}.future-buttons a.ext{background:#fff;color:#0b1e33;border:1px solid #cbd5e1}.keydate{color:#c92a2a;font-weight:800}.coming{background:#f1f5f9;border:1px dashed #cbd5e1;border-radius:16px;padding:36px;text-align:center;color:#64748b;font-weight:700}.page-hero{background:#0b1e33;color:#fff;padding:56px 0;text-align:center;border-bottom:4px solid #c92a2a}.page-hero h1{font-size:clamp(2rem,5vw,3rem)}</style></head><body><div class="top-backdrop-container">
+        <img src="https://github.com/josephhku-del/my-website/blob/main/congressthemebackdrop.jpeg?raw=true" alt="Congress Theme Backdrop" class="top-backdrop-img">
+    </div>
+
+    <!-- ===== Navbar ===== -->
+    <nav class="future-buttons" aria-label="Congress sections"><a href="index.html">Home</a><a href="programme.html">Programme</a><a href="speakers.html">Speakers</a><a href="papers.html" style="background:#c92a2a">Papers</a><a href="registration.html">Registration</a><a href="sponsorship.html">Sponsorship & Exhibition</a><a href="venue.html">Venue & Travel</a><a href="young-social.html">Young QS & Social</a><a href="oc.html">Organising Committee</a><a href="news.html">News</a><a href="faq.html">FAQ</a><a class="ext" href="https://paqs2027.com" target="_blank" rel="noopener">PAQS 2027 ↗</a><a class="ext" href="https://paqs2026.com" target="_blank" rel="noopener">PAQS 2026 ↗</a></nav><header class="page-hero"><div class="container"><h1>Call for Papers</h1><p>ICEC-PAQS Joint World Congress 2028 · Hong Kong · 21–27 September 2028</p></div></header><main><section class="section-about" id="key-dates"><div class="container"><h2><span class="lang-en">Key Dates</span><span class="lang-zh">重要日期</span></h2><table class="key-dates"><tr><td>Call for papers launch at Qingdao</td><td>Oct / Nov 2027</td></tr><tr><td>Abstract deadline</td><td>31 Jan 2028</td></tr><tr><td>Acceptance notification</td><td>15 Mar 2028</td></tr><tr><td>Registration opens</td><td>Mar 2028</td></tr><tr><td>Full paper deadline</td><td>31 May 2028</td></tr><tr><td>Early bird closes</td><td>31 May 2028</td></tr><tr><td>Detailed programme</td><td>31 Jul 2028</td></tr><tr><td>Registration closes</td><td>31 Aug 2028</td></tr></table></div></section>
+<!-- ===== Programme Section ===== -->
+    <section class="section-about"><div class="container"><h2>Scientific (Papers)</h2><p>PIC: Prof MY Leung and Dr Sandy Tang</p><p>Call for abstracts/papers launches at PAQS Congress Qingdao, <span class="keydate">Oct/Nov 2027</span>. Abstract deadline <span class="keydate">31 Jan 2028</span>; acceptance notification <span class="keydate">15 Mar 2028</span>; full paper deadline <span class="keydate">31 May 2028</span>.</p></div></section></main><footer class="footer">
+        <div class="container">
+            <div><span class="lang-en">© 2028 · ICEC-PAQS Joint World Congress 2028 · Hong Kong</span><span class="lang-zh">© 2028 · ICEC-PAQS 2028 聯合世界大會 · 香港</span></div>
+            <div style="font-size:0.85rem;">
+                <span class="lang-en">Organised by The Hong Kong Institute of Surveyors</span>
+                <span class="lang-zh">主辦：香港測量師學會</span>
+                &nbsp;|&nbsp;
+                <a href="#"><span class="lang-en">Privacy</span><span class="lang-zh">私隱政策</span></a>
+                ·
+                <a href="#contact"><span class="lang-en">Contact</span><span class="lang-zh">聯絡我們</span></a>
+            </div>
+        </div>
+    </footer><script>
+        (function() {
+            // Language Handler
+            const body = document.body;
+            const langBtns = document.querySelectorAll('.lang-btn');
+
+            function setLanguage(lang) {
+                body.classList.remove('lang-en', 'lang-zh');
+                body.classList.add('lang-' + lang);
+
+                langBtns.forEach(btn => {
+                    btn.classList.remove('active');
+                    if (btn.dataset.lang === lang) {
+                        btn.classList.add('active');
+                    }
+                });
+
+                localStorage.setItem('icec-paqs-lang', lang);
+            }
+
+            const savedLang = localStorage.getItem('icec-paqs-lang');
+            if (savedLang && (savedLang === 'en' || savedLang === 'zh')) {
+                setLanguage(savedLang);
+            } else {
+                setLanguage('en');
+            }
+
+            langBtns.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    const lang = this.dataset.lang;
+                    setLanguage(lang);
+                });
+            });
+        })();
+    </script></body></html>

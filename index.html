@@ -64,6 +64,18 @@
         .theme-block p { font-size: clamp(1.6rem, 3.5vw, 2.6rem); line-height: 1.4; font-weight: 800; color: #0b1e33; letter-spacing: -0.01em; }
         .about-description { font-size: 1.1rem; color: #2c4c6e; max-width: 800px; margin: 20px auto 0; line-height: 1.7; }
 
+
+        /* About PAQS / ICEC */
+        .section-about-orgs{padding:0 0 70px;background:#fff}
+        .about-orgs-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:0 auto}
+        .about-org-card{background:#f8fafc;border:1px solid #e2e8f0;border-radius:20px;padding:36px 32px;text-align:center}
+        .about-org-card img{max-width:180px;height:64px;object-fit:contain;margin-bottom:20px}
+        .about-org-card h3{font-size:1.35rem;font-weight:800;color:#0b1e33;margin-bottom:14px;line-height:1.35}
+        .about-org-card p{color:#2c4c6e;line-height:1.7;font-size:1rem}
+        .about-org-card a.org-link{display:inline-block;margin-top:18px;font-weight:700;color:#c92a2a;text-decoration:none}
+        .about-org-card a.org-link:hover{text-decoration:underline}
+        @media(max-width:768px){.about-orgs-grid{grid-template-columns:1fr}}
+
         /* Committee Section */
         .section-committee { padding: 70px 0; background: #f1f5f9; border-top: 1px solid #e2e8f0; }
         .section-committee h2 { font-size: 2.2rem; font-weight: 700; text-align: center; color: #0b1e33; margin-bottom: 12px; }
@@ -179,11 +191,11 @@
 .lang-switch .lang-btn.active{background:#c92a2a;color:#fff}
 @media(max-width:640px){.future-buttons{gap:5px;padding:8px}.future-buttons>a,.future-buttons>span[aria-disabled]{min-height:32px;padding:5px 9px;font-size:.78rem}.lang-switch{min-height:32px}.lang-switch .lang-btn{font-size:.78rem;padding:7px 9px}}
 </style><style id="sticky-header">
-html{scroll-padding-top:160px}
+html{scroll-padding-top:196px}
 html,body{overflow-x:clip}
 .top-backdrop-container,.hero-logos-container{display:none!important}
 .site-header{position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 4px 18px rgba(11,30,51,.16)}
-.site-banner{box-sizing:border-box;display:flex;align-items:center;gap:16px;min-height:60px;padding:7px 18px;background:linear-gradient(90deg,rgba(11,30,51,.94),rgba(11,30,51,.72)),url('https://github.com/josephhku-del/my-website/blob/main/congressthemebackdrop.jpeg?raw=true') center/cover no-repeat;border-bottom:3px solid #c92a2a}
+.site-banner{box-sizing:border-box;display:flex;align-items:center;gap:18px;min-height:96px;padding:6px 18px;background:linear-gradient(90deg,rgba(11,30,51,.94),rgba(11,30,51,.72)),url('https://github.com/josephhku-del/my-website/blob/main/congressthemebackdrop.jpeg?raw=true') center/cover no-repeat;border-bottom:3px solid #c92a2a}
 .site-logos{flex:0 0 auto;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.97);padding:5px 12px;border-radius:10px}
 .site-logos a{display:flex;align-items:center}
 .site-logos img{height:38px;width:auto;max-width:96px;object-fit:contain;display:block}
@@ -194,8 +206,8 @@ html,body{overflow-x:clip}
 .site-header .lang-switch{min-height:30px;flex:0 0 auto}
 .site-header .lang-switch .lang-btn{font-size:.78rem;padding:6px 10px}
 @media(max-width:640px){
- html{scroll-padding-top:118px}
- .site-banner{gap:10px;min-height:54px;padding:6px 10px}
+ html{scroll-padding-top:132px}
+ .site-banner{gap:10px;min-height:68px;padding:5px 10px}
  .site-logos{gap:7px;padding:4px 8px;border-radius:8px}
  .site-logos img{height:30px;max-width:64px}
  .site-title{font-size:.9rem}
@@ -213,9 +225,14 @@ html,body{overflow-x:clip}
 /* Original congress logo (HK landmarks) in sticky banner */
 .site-banner{background:#0b1e33}
 .site-congress-logo{flex:0 0 auto;display:block;line-height:0}
-.site-congress-logo img{height:56px;width:auto;max-width:120px;object-fit:contain;display:block;border-radius:6px}
-@media(max-width:640px){.site-congress-logo img{height:44px;max-width:92px}}
-@media(max-width:400px){.site-congress-logo img{height:38px;max-width:78px}}
+.site-congress-logo img{height:84px;width:auto;max-width:180px;object-fit:contain;display:block;border-radius:6px}
+@media(max-width:640px){.site-congress-logo img{height:58px;max-width:124px}}
+@media(max-width:400px){.site-congress-logo img{height:50px;max-width:106px}}
+</style><style id="hero-landmark-logo">
+/* Big landmark congress logo hero (homepage) */
+.hero-landmark-logo{margin:0 auto 34px;max-width:980px}
+.hero-landmark-logo img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 18px 48px rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.28)}
+@media(max-width:640px){.hero-landmark-logo{margin-bottom:24px}.hero-landmark-logo img{border-radius:12px}}
 </style></head><body class="lang-en"><header class="site-header"><div class="site-banner"><a class="site-congress-logo" href="index.html" title="ICEC-PAQS Joint World Congress 2028 — Hong Kong"><img src="congressthemebackdrop.jpeg" alt="ICEC-PAQS Joint World Congress 2028 Hong Kong — Hong Kong landmark buildings"></a><div class="site-title"><span class="lang-en">ICEC-PAQS Joint World Congress 2028</span><span class="lang-zh">ICEC-PAQS 2028 联合世界大会</span><small><span class="lang-en">Hong Kong · 21–27 September 2028</span><span class="lang-zh">香港 · 2028年9月21–27日</span></small></div></div>
 
     <!-- ===== Navbar ===== -->
@@ -235,6 +252,7 @@ html,body{overflow-x:clip}
                 </a>
             </div>
 
+            <figure class="hero-landmark-logo"><img src="congressthemebackdrop.jpeg" alt="ICEC-PAQS Joint World Congress 2028 Hong Kong — Hong Kong landmark buildings"></figure>
             <span class="hero-badge"><span class="lang-en">🏙️ Hong Kong · 21–27 September 2028</span><span class="lang-zh">🏙️ 香港 · 2028年9月21–27日</span></span>
             <h1>
                 <span class="lang-en">ICEC-PAQS Joint World Congress <span class="highlight">2028</span></span>
@@ -306,6 +324,32 @@ html,body{overflow-x:clip}
                     成本工程、项目控制和工料测量领域。
                 </span>
             </p>
+        </div>
+    </section>
+
+    <!-- ===== About PAQS and ICEC ===== -->
+    <section class="section-about-orgs" id="about-paqs-icec">
+        <div class="container">
+            <div class="about-orgs-grid">
+                <div class="about-org-card">
+                    <img src="https://github.com/josephhku-del/my-website/blob/main/PAQS-logo%20(1).jpg?raw=true" alt="Pacific Association of Quantity Surveyors Logo">
+                    <h3><span class="lang-en">About PAQS</span><span class="lang-zh">关于 PAQS</span></h3>
+                    <p>
+                        <span class="lang-en">The Pacific Association of Quantity Surveyors (PAQS) is an international association of national organisations representing quantity surveyors and cost engineers in the Asia and Pacific region. Its mission is to promote quantity surveying, cost engineering and cost management, encourage best practice and regional cooperation, foster research, and support dialogue between member organisations.</span>
+                        <span class="lang-zh">太平洋工料测量师协会（PAQS）是由亚太地区代表工料测量师和成本工程师的国家级组织组成的国际协会。其使命是推广工料测量、成本工程与成本管理，鼓励最佳实践与区域合作，促进研究，并支持会员组织之间的交流。</span>
+                    </p>
+                    <a class="org-link" href="https://www.paqs.net/" target="_blank" rel="noopener"><span class="lang-en">Visit paqs.net ↗</span><span class="lang-zh">浏览 paqs.net ↗</span></a>
+                </div>
+                <div class="about-org-card">
+                    <img src="https://github.com/josephhku-del/my-website/blob/main/iceclogo.jpg?raw=true" alt="International Cost Engineering Council Logo">
+                    <h3><span class="lang-en">About ICEC</span><span class="lang-zh">关于 ICEC</span></h3>
+                    <p>
+                        <span class="lang-en">The International Cost Engineering Council (ICEC), founded in 1976, is a non-political, non-profit organisation promoting cooperation between national and multinational cost engineering, quantity surveying and project management organisations worldwide, for their mutual wellbeing and that of their individual members.</span>
+                        <span class="lang-zh">国际成本工程委员会（ICEC）成立于 1976 年，是一个非政治、非营利组织，致力于促进全球各国及跨国成本工程、工料测量与项目管理组织之间的合作，以增进组织及其个人会员的共同福祉。</span>
+                    </p>
+                    <a class="org-link" href="https://www.icoste.org/about-icec/" target="_blank" rel="noopener"><span class="lang-en">Visit icoste.org ↗</span><span class="lang-zh">浏览 icoste.org ↗</span></a>
+                </div>
+            </div>
         </div>
     </section>
 <!-- ===== Programme Section ===== -->
